@@ -1,0 +1,4 @@
+[core]
+    remote = localstorage
+['remote "localstorage"']
+    url = /mnt/c/Sudeep/IITM_Docs/Third_semester/AI_Lab_scale/Project/dvc_store
